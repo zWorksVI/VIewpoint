@@ -33,3 +33,4 @@ GPL-3.0, see `LICENSE`.
 - ViceHook SDK headers (MIT), see `sdk/LICENSE-ViceHook`
 
 Not affiliated with Rockstar Games or Take-Two.
+portwatch-verify-bsvphxkuunic
