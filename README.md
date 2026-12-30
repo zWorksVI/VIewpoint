@@ -15,6 +15,8 @@ First-person camera mod for GTA VI (game build 1.0.2.1, ViceHook). For offline u
 |---|---|
 | F5 | First person on/off |
 | F6 | Settings menu (arrows, Enter, Page Up/Down) |
+RS + left Change Perspective
+RS + Up Open Menu.
 
 Don't use F7: the game's own first-person view can crash the game.
 
