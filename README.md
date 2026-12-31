@@ -13,8 +13,8 @@ First-person camera mod for GTA VI (game build 1.0.2.1, ViceHook). For offline u
 ## Keys
 | Key | Action |
 |---|---|
-| F5 | First person on/off |
-| F6 | Settings menu (arrows, Enter, Page Up/Down) |
+| DELETE | First person on/off |
+| END | Settings menu (arrows, Enter, Page Up/Down) |
 |RS + left|Change Perspective|
 |RS + Up|Open Menu.|
 
